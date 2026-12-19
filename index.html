@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CWG Music</title>
+  <link rel="icon" type="image/png" href="channels4_profile.png">
+  <style>
+    @font-face {
+      font-family: 'OPTIHandelGothic';
+      src: url('OPTIHandelGothic-Light.otf') format('opentype');
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0d161f;
+      background-image: url('Invincible_BG.png');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    
+    header {
+      background-color: #5e0f0f;
+      border-bottom: 2px solid #5e0f0f;
+      padding: 24px 32px;
+      text-align: center;
+      font-family: 'OPTIHandelGothic', sans-serif;
+    }
+
+    header h1 {
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #ffd6d6;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffd6d6;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 20px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background-color: #ffffff;
+      color: #5c0808;
+    }
+
+    header form {
+      display: inline-flex;
+      background-color: #ff2600;
+      border: 1px solid #44ff00;
+      border-radius: 25px;
+      padding: 4px 6px 4px 16px;
+    }
+
+    header input[type="text"] {
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #ffffff;
+      font-size: 14px;
+      width: 220px;
+    }
+
+    header input[type="text"]::placeholder {
+      color: #d9a3a3;
+    }
+
+    header button {
+      background-color: #ffffff;
+      color: #44ff00;
+      border: none;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    header button:hover {
+      background-color: #44ff00;
+    }
+
+    .video-row {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 40px 20px;
+      flex-wrap: wrap;
+    }
+
+    .video-row iframe {
+      width: 560px;
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 2px solid #5c0808;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CWG Music</h1>
+    <p><strong>No Copyright Music — Free to use in your videos and streams</strong></p>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="usage.html">Usage Policy</a>
+      <a href="submit.html">Submit Music</a>
+    </nav>
+    <form action="index.html">
+      <input type="text" placeholder="Search tracks, artists...">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <div class="video-row">
+    <!-- Video 1 -->
+    <iframe 
+      src="https://youtube.com/embed/TL1ifyxEOrI?si=_rJF4BPFnRcGz6-o"
+      title="Eemon Jonglie (Feat Sohan) notun Swapner Daak - Copyright Free Music" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Video 2 -->
+    <iframe 
+      src="https://youtube.com/embed/ef2FP6q4Jn8?si=AzSVUzia6MEe-gfx" 
+      title="DJ Tohaan - Chillo [CGW Release]" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+</html>
